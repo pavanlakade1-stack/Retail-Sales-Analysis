@@ -361,3 +361,24 @@ Data Analytics Portfolio Project
 - Furniture generated comparatively lower profit.
 - Regional analysis helps identify differences in sales performance.
 - Product-level analysis highlights high-performing and low-performing sub-categories.
+
+
+
+## Project Methodology
+
+### 1. Data Cleaning – Microsoft Excel
+- Checked missing and duplicate records.
+- Validated data types and column values.
+- Prepared the cleaned dataset for analysis.
+
+### 2. Database Analysis – MySQL
+- Created the retail sales database.
+- Imported the cleaned dataset.
+- Performed exploratory data analysis using SQL queries.
+- Analyzed sales, profit, customers, regions, and product categories.
+
+### 3. Dashboard Development – Power BI
+- Built data relationships and a date table.
+- Created DAX measures for business KPIs.
+- Developed interactive dashboards.
+- Used slicers and visualizations to explore business performance.
