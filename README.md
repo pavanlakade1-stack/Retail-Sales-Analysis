@@ -382,3 +382,12 @@ Data Analytics Portfolio Project
 - Created DAX measures for business KPIs.
 - Developed interactive dashboards.
 - Used slicers and visualizations to explore business performance.
+
+
+
+## Future Scope
+
+- Automate data refresh and reporting.
+- Add more advanced customer segmentation.
+- Perform sales forecasting using Python.
+- Develop deeper customer and product performance analysis.
