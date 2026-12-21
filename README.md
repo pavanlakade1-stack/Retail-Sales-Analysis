@@ -384,7 +384,3 @@ Data Analytics Portfolio Project
 - Add more advanced customer segmentation.
 - Perform sales forecasting using Python.
 - Develop deeper customer and product performance analysis.
-
-
-- Perform sales forecasting using Python.
-- Develop deeper customer and product performance analysis.
