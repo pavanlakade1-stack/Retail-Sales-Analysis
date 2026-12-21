@@ -38,21 +38,19 @@ The project demonstrates practical data analytics skills using Microsoft Excel, 
 
 
 
+
+
+## Tools and Technologies
+
 | Tool | Purpose |
-
-|------|---------|
-
+|---|---|
 | Microsoft Excel | Data cleaning and validation |
-
 | MySQL | Data querying and business analysis |
-
 | Power BI | Data modeling and visualization |
-
 | DAX | KPI calculations and analytical measures |
-
 | Git | Version control |
-
 | GitHub | Project documentation and portfolio hosting |
+
 
 
 
