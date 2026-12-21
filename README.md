@@ -329,4 +329,25 @@ This project demonstrates how retail transaction data can be transformed into me
 Data Analytics Portfolio Project
 
 
+---
+
+## Power BI Dashboard
+
+### 1. Sales Overview Dashboard
+
+![Sales Overview](screenshots/sales_overview.png)
+
+### 2. Product Analysis Dashboard
+
+![Product Analysis](screenshots/product_analysis.png)
+
+---
+
+## Project Files
+
+- `dashboard/` - Power BI dashboard file
+- `data/` - Original and cleaned datasets
+- `screenshots/` - Dashboard screenshots
+- `sql/` - SQL scripts for analysis
+
 
