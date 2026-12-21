@@ -1,8 +1,8 @@
-\# Retail Sales Analysis | End-to-End Data Analytics Project
+# Retail Sales Analysis | End-to-End Data Analytics Project
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,30 +14,23 @@ The project demonstrates practical data analytics skills using Microsoft Excel, 
 
 
 
-\## Business Objectives
+## Business Objectives
 
 
 
-\- Analyze overall sales and profitability.
+- Analyze overall sales and profitability.
 
-\- Identify high-performing and underperforming product categories.
+- Identify high-performing and underperforming product categories.
 
-\- Evaluate monthly sales trends.
+- Evaluate monthly sales trends.
 
-\- Compare sales performance across regions.
+- Compare sales performance across regions.
 
-\- Analyze customer segment contributions.
+- Analyze customer segment contributions.
 
-\- Identify loss-making product sub-categories.
+- Identify loss-making product sub-categories.
 
-\- Develop an interactive business intelligence dashboard.
-
-
-
-\## Tools and Technologies
-
-
-
+- Develop an interactive business intelligence dashboard.
 
 
 ## Tools and Technologies
@@ -54,7 +47,7 @@ The project demonstrates practical data analytics skills using Microsoft Excel, 
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -62,45 +55,45 @@ The project uses the Sample Superstore retail dataset, containing information re
 
 
 
-\- Orders and customers
+- Orders and customers
 
-\- Products and categories
+- Products and categories
 
-\- Sales and profit
+- Sales and profit
 
-\- Quantity and discount
+- Quantity and discount
 
-\- Geographic regions
+- Geographic regions
 
-\- Customer segments
+- Customer segments
 
-\- Order and shipping dates
-
-
-
-\## Project Workflow
+- Order and shipping dates
 
 
 
-1\. Data collection
-
-2\. Data cleaning and validation using Excel
-
-3\. Data preparation and SQL analysis using MySQL
-
-4\. Data modeling in Power BI
-
-5\. DAX measure creation
-
-6\. Interactive dashboard development
-
-7\. Business insights and recommendations
-
-8\. Project documentation
+## Project Workflow
 
 
 
-\## Key Performance Indicators (KPIs)
+1. Data collection
+
+2. Data cleaning and validation using Excel
+
+3. Data preparation and SQL analysis using MySQL
+
+4. Data modeling in Power BI
+
+5. DAX measure creation
+
+6. Interactive dashboard development
+
+7. Business insights and recommendations
+
+8. Project documentation
+
+
+
+## Key Performance Indicators (KPIs)
 
 
 
@@ -124,11 +117,11 @@ The project uses the Sample Superstore retail dataset, containing information re
 
 
 
-\## Dashboard Preview
+## Dashboard Preview
 
 
 
-\### Page 1 - Sales Overview
+### Page 1 - Sales Overview
 
 
 
@@ -144,19 +137,19 @@ Key visualizations:
 
 
 
-\- Monthly Sales Trend
+- Monthly Sales Trend
 
-\- Sales by Category
+- Sales by Category
 
-\- Profit by Category
+- Profit by Category
 
-\- Sales by Region
+- Sales by Region
 
-\- Sales by Segment
+- Sales by Segment
 
 
 
-\### Page 2 - Product Performance Analysis
+### Page 2 - Product Performance Analysis
 
 
 
@@ -172,75 +165,75 @@ Key visualizations:
 
 
 
-\- Sales by Sub-Category
+- Sales by Sub-Category
 
-\- Profit by Sub-Category
+- Profit by Sub-Category
 
-\- Positive and negative profit comparison
-
-
-
-\## Dashboard Features
+- Positive and negative profit comparison
 
 
 
-\- Seven dynamic KPI cards
-
-\- Interactive year, region, category, and segment filters
-
-\- Synchronized slicers across dashboard pages
-
-\- Interactive page navigation
-
-\- Conditional formatting for negative profits
-
-\- Dynamic sales and profitability analysis
-
-\- Custom date table and DAX measures
+## Dashboard Features
 
 
 
-\## Key Business Insights
+- Seven dynamic KPI cards
+
+- Interactive year, region, category, and segment filters
+
+- Synchronized slicers across dashboard pages
+
+- Interactive page navigation
+
+- Conditional formatting for negative profits
+
+- Dynamic sales and profitability analysis
+
+- Custom date table and DAX measures
 
 
 
-\- Technology generates the highest sales at approximately 839.9K and the highest profit at 146.5K.
-
-\- The West region contributes approximately 31.8% of total sales.
-
-\- The Consumer segment generates the highest sales at approximately 1.17M.
-
-\- Chairs generate the highest sub-category sales at approximately 335.8K.
-
-\- Copiers generate the highest sub-category profit at approximately 56.1K.
-
-\- Tables generate approximately 208K in sales but record a loss of approximately 17.8K.
-
-\- Bookcases and Supplies also record negative profits.
-
-\- Furniture generates substantial sales but comparatively low profitability.
+## Key Business Insights
 
 
 
-\## Business Recommendations
+- Technology generates the highest sales at approximately 839.9K and the highest profit at 146.5K.
+
+- The West region contributes approximately 31.8% of total sales.
+
+- The Consumer segment generates the highest sales at approximately 1.17M.
+
+- Chairs generate the highest sub-category sales at approximately 335.8K.
+
+- Copiers generate the highest sub-category profit at approximately 56.1K.
+
+- Tables generate approximately 208K in sales but record a loss of approximately 17.8K.
+
+- Bookcases and Supplies also record negative profits.
+
+- Furniture generates substantial sales but comparatively low profitability.
 
 
 
-\- Investigate pricing, discounts, and costs for loss-making products.
-
-\- Prioritize profitable product categories and sub-categories.
-
-\- Review the profitability of the Furniture category.
-
-\- Develop targeted marketing strategies for the Consumer segment.
-
-\- Investigate growth opportunities in lower-performing regions.
-
-\- Use historical monthly sales trends to support inventory and demand planning.
+## Business Recommendations
 
 
 
-\## Project Structure
+- Investigate pricing, discounts, and costs for loss-making products.
+
+- Prioritize profitable product categories and sub-categories.
+
+- Review the profitability of the Furniture category.
+
+- Develop targeted marketing strategies for the Consumer segment.
+
+- Investigate growth opportunities in lower-performing regions.
+
+- Use historical monthly sales trends to support inventory and demand planning.
+
+
+
+## Project Structure
 
 
 
@@ -266,51 +259,51 @@ Key visualizations:
 
 
 
-\## How to Use This Project
+## How to Use This Project
 
 
 
-1\. Download or clone this repository.
+1. Download or clone this repository.
 
-2\. Explore the dataset in the data folder.
+2. Explore the dataset in the data folder.
 
-3\. Review the SQL queries in the sql folder.
+3. Review the SQL queries in the sql folder.
 
-4\. Open the Power BI file using Power BI Desktop.
+4. Open the Power BI file using Power BI Desktop.
 
-5\. Explore the dashboard using interactive filters and navigation buttons.
-
-
-
-\## Skills Demonstrated
+5. Explore the dashboard using interactive filters and navigation buttons.
 
 
 
-\- Data Cleaning
-
-\- Data Validation
-
-\- SQL
-
-\- Exploratory Data Analysis
-
-\- Data Modeling
-
-\- DAX
-
-\- Data Visualization
-
-\- Business Intelligence
-
-\- Dashboard Development
-
-\- Business Problem Solving
-
-\- Data Storytelling
+## Skills Demonstrated
 
 
 
-\## Conclusion
+- Data Cleaning
+
+- Data Validation
+
+- SQL
+
+- Exploratory Data Analysis
+
+- Data Modeling
+
+- DAX
+
+- Data Visualization
+
+- Business Intelligence
+
+- Dashboard Development
+
+- Business Problem Solving
+
+- Data Storytelling
+
+
+
+## Conclusion
 
 
 
@@ -318,7 +311,7 @@ This project demonstrates how retail transaction data can be transformed into me
 
 
 
-\## Author
+## Author
 
 
 
@@ -389,5 +382,9 @@ Data Analytics Portfolio Project
 
 - Automate data refresh and reporting.
 - Add more advanced customer segmentation.
+- Perform sales forecasting using Python.
+- Develop deeper customer and product performance analysis.
+
+
 - Perform sales forecasting using Python.
 - Develop deeper customer and product performance analysis.
