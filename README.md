@@ -351,3 +351,13 @@ Data Analytics Portfolio Project
 - `sql/` - SQL scripts for analysis
 
 
+
+## Key Business Insights
+
+- Total sales reached 2.33M with total profit of 292.30K.
+- Overall profit margin was 12.56%.
+- Consumer segment generated the highest sales.
+- Technology was the highest profit-generating category.
+- Furniture generated comparatively lower profit.
+- Regional analysis helps identify differences in sales performance.
+- Product-level analysis highlights high-performing and low-performing sub-categories.
